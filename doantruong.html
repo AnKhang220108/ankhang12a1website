@@ -66,7 +66,27 @@
             text-align: center;
             padding: 15px;
             margin-top: 20px;
+            }
+         .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
         }
+
+        .gallery img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
     </style>
 </head>
 <body>
@@ -116,6 +136,18 @@
             <li>Tổ chức và quản lý các Câu lạc bộ học sinh</li>
         </ul>
     </section>
+    <section id="hinhanh">
+    <h2>Hình ảnh hoạt động Đoàn Trường</h2>
+    <p>Một số hình ảnh tiêu biểu trong các hoạt động của Đoàn Trường THPT Cửa Tùng.</p>
+
+    <div class="gallery">
+        <img src="image/hoatdong1.jpg" alt="Hoạt động Đoàn Trường">
+        <img src="image/hoatdong2.jpg" alt="Sinh hoạt Đoàn">
+        <img src="image/hoatdong3.jpg" alt="Thanh niên tình nguyện">
+        <img src="image/hoatdong4.jpg" alt="Văn nghệ – thể thao">
+    </div>
+</section>
+
 
     <section id="doanvien">
         <h2>Đoàn viên – Thanh niên</h2>
